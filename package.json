@@ -1,0 +1,14 @@
+{
+  "name": "red-repuestos-smart-contract",
+  "version": "1.0.0",
+  "description": "Smart contract para trazabilidad de repuestos electrónicos",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "hardhat": "2.28.0"
+  }
+}
